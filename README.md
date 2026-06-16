@@ -1,8 +1,8 @@
 Penjelasan
 
-Saya telah membuat aplikasi bernama “Picverse”, dan aplikasi tersebut memiliki 5 halaman/menu utama:
+Saya telah mendesain sebuah website bernama “Picverse”, dan di website tersebut memiliki 5 halaman/menu utama:
 1. Home Page
-Home Page merupakan halaman utama saat membuka aplikasi. Halaman ini mempunyai slider untuk menunjukkan kreasi-kreasi pengguna (sebagai showcase) agar menarik perhatian pengguna baru. Halaman ini juga menunjukkan trending tags (tags yang sering digunakan pengguna) dan juga featured artworks (karya pengguna yang sedang terkenal/booming).
+Home Page merupakan halaman utama saat membuka website. Halaman ini mempunyai slider untuk menunjukkan kreasi-kreasi pengguna (sebagai showcase) agar menarik perhatian pengguna baru. Halaman ini juga menunjukkan trending tags (tags yang sering digunakan pengguna) dan juga featured artworks (karya pengguna yang sedang terkenal/booming).
 2. Gallery Page
 Gallery Page merupakan halaman untuk menampilkan semua karya para pengguna yang telah di post. Halaman ini memiliki fitur 1. Ketika karya di hover, akan menunjukkan judul, nama pembuat, dan juga total likes, 2. Ketika karya di klik, akan menampilkan karya versi desain penuhnya agar pengguna dapat melihat karyanya dengan jelas.
 3. Submission Page
@@ -11,9 +11,9 @@ Submission Page merupakan halaman untuk memposting karya para pengguna. Untuk me
 4. Community Page
 Community Page merupakan halaman untuk berkoneksi dengan pengguna lainnya. Para pengguna dapat membuat forum diskusinya sendiri dan memulai percakapan dengan pengguna lainnya. Selain itu, halaman ini juga memiliki fitur active users dan recent activity. Pengguna dapat melihat siapa saja yang sedang aktif, dan juga aktivitas terkini seperti jika ada yang menyukai postingannya, mengikuti anda, ataupun membuat forum baru.
 5. About Us Page
-About Us Page merupakan halaman untuk mendeskripsikan dan menceritakan semua tentang Picverse, mulai dari kegunaannya, visi dan misi, dan juga fitur-fitur Utama aplikasi tersebut.
+About Us Page merupakan halaman untuk mendeskripsikan dan menceritakan semua tentang Picverse, mulai dari kegunaannya, visi dan misi, dan juga fitur-fitur Utama website tersebut.
 
-Link Video Dokumentasi (Run Aplikasi):
+Link Video Dokumentasi (Run website):
 https://drive.google.com/file/d/1ygRqWq7thNw69KHzElNl2p2CKMPWJxxF/view?usp=sharing
 
 Link Figma:
